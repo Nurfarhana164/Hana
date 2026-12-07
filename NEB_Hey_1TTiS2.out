@@ -1,0 +1,2268 @@
+
+     Program NEB v.7.0 starts on 29Apr2026 at  9:54:34 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on    32 processors
+
+     MPI processes distributed on     1 nodes
+     R & G space division:  proc/nbgrp/npool/nimage =      32
+     19096 MiB available memory on the printing compute node when the environment starts
+ 
+
+     Parsing file: NEB.in
+     Reading input from pw_1.in
+Warning: card &CELL ignored
+Warning: card     CELL_DYNAMICS  = "BFGS" ignored
+Warning: card     PRESS_CONV_THR =  0.5 !DEFAULT ignored
+Warning: card / ignored
+
+     -------------------------------------------------
+     Parameters for Dispersion (Grimme-D2) Correction:
+     -------------------------------------------------
+       atom      VdW radius       C_6     
+
+        S          3.180        193.230
+        Ti         2.952        374.666
+        H          1.892          4.857
+     Reading input from pw_2.in
+Warning: card &CELL ignored
+Warning: card     CELL_DYNAMICS  = "BFGS" ignored
+Warning: card     PRESS_CONV_THR =  0.5 !DEFAULT ignored
+Warning: card / ignored
+
+     -------------------------------------------------
+     Parameters for Dispersion (Grimme-D2) Correction:
+     -------------------------------------------------
+       atom      VdW radius       C_6     
+
+        S          3.180        193.230
+        Ti         2.952        374.666
+        H          1.892          4.857
+
+     initial path length           =  6.4692 bohr
+     initial inter-image distance  =  1.6173 bohr
+ 
+     string_method                 =    neb
+     restart_mode                  =    from_scratch
+     opt_scheme                    =    broyden
+     num_of_images                 =    5
+     nstep_path                    =    150
+     CI_scheme                     =    no-CI
+     first_last_opt                =    F
+     use_freezing                  =    F
+     ds                            =    1.0000 a.u.
+     k_max                         =    0.1000 a.u.
+     k_min                         =    0.1000 a.u.
+     suggested k_max               =    0.6169 a.u.
+     suggested k_min               =    0.6169 a.u.
+     path_thr                      =    0.0500 eV / A
+
+     ------------------------------ iteration   1 ------------------------------
+
+     tcpu =      0.6    self-consistency for image   1
+     tcpu =   1296.3    self-consistency for image   2
+     tcpu =   2711.2    self-consistency for image   3
+     tcpu =   4038.7    self-consistency for image   4
+     tcpu =   5349.1    self-consistency for image   5
+
+     activation energy (->) =   2.190044 eV
+     activation energy (<-) =   5.461535 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20570.3660706            3.069671            F
+         3     -20569.5081900            1.032891            F
+         4     -20571.1191159            1.194754            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  6.469 bohr
+     inter-image distance =  1.617 bohr
+
+     ------------------------------ iteration   2 ------------------------------
+
+     tcpu =   6439.1    self-consistency for image   2
+     tcpu =   7960.5    self-consistency for image   3
+     tcpu =   9614.1    self-consistency for image   4
+
+     activation energy (->) =   2.166747 eV
+     activation energy (<-) =   5.438238 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20570.5292294            2.948675            F
+         3     -20569.5314867            1.009597            F
+         4     -20571.1636786            1.162850            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  6.473 bohr
+     inter-image distance =  1.618 bohr
+
+     ------------------------------ iteration   3 ------------------------------
+
+     tcpu =  10765.0    self-consistency for image   2
+     tcpu =  13973.4    self-consistency for image   3
+     tcpu =  15744.5    self-consistency for image   4
+
+     activation energy (->) =   2.018790 eV
+     activation energy (<-) =   5.290281 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.3907005            1.092953            F
+         3     -20569.6794437            0.834076            F
+         4     -20571.4456923            0.882877            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  6.680 bohr
+     inter-image distance =  1.670 bohr
+
+     ------------------------------ iteration   4 ------------------------------
+
+     tcpu =  17312.4    self-consistency for image   2
+     tcpu =  20257.4    self-consistency for image   3
+     tcpu =  22178.8    self-consistency for image   4
+
+     activation energy (->) =   1.851510 eV
+     activation energy (<-) =   5.123001 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20570.4682625            8.221933            F
+         3     -20569.8467244            0.928430            F
+         4     -20571.7514458            0.797123            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.154 bohr
+     inter-image distance =  1.788 bohr
+
+     ------------------------------ iteration   5 ------------------------------
+
+     tcpu =  23670.3    self-consistency for image   2
+     tcpu =  26393.1    self-consistency for image   3
+     tcpu =  28008.2    self-consistency for image   4
+
+     activation energy (->) =   1.959947 eV
+     activation energy (<-) =   5.231438 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.4588260            0.728188            F
+         3     -20569.7382867            0.797036            F
+         4     -20571.5389138            0.853981            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  6.760 bohr
+     inter-image distance =  1.690 bohr
+
+     ------------------------------ iteration   6 ------------------------------
+
+     tcpu =  29398.4    self-consistency for image   2
+     tcpu =  30525.3    self-consistency for image   3
+     tcpu =  31786.5    self-consistency for image   4
+
+     activation energy (->) =   1.921949 eV
+     activation energy (<-) =   5.193440 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.4743731            0.882043            F
+         3     -20569.7762852            0.823128            F
+         4     -20571.5921865            0.848130            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  6.800 bohr
+     inter-image distance =  1.700 bohr
+
+     ------------------------------ iteration   7 ------------------------------
+
+     tcpu =  32842.0    self-consistency for image   2
+     tcpu =  34059.4    self-consistency for image   3
+     tcpu =  35442.1    self-consistency for image   4
+
+     activation energy (->) =   1.887172 eV
+     activation energy (<-) =   5.158663 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.4930158            0.598388            F
+         3     -20569.8110626            0.869200            F
+         4     -20571.6228198            0.863850            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  6.799 bohr
+     inter-image distance =  1.700 bohr
+
+     ------------------------------ iteration   8 ------------------------------
+
+     tcpu =  36571.9    self-consistency for image   2
+     tcpu =  38315.1    self-consistency for image   3
+     tcpu =  40104.3    self-consistency for image   4
+
+     activation energy (->) =   1.642806 eV
+     activation energy (<-) =   4.914297 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.4574268            1.834182            F
+         3     -20570.0554279            1.264643            F
+         4     -20571.7923891            1.009150            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  6.885 bohr
+     inter-image distance =  1.721 bohr
+
+     ------------------------------ iteration   9 ------------------------------
+
+     tcpu =  41638.7    self-consistency for image   2
+     tcpu =  44205.7    self-consistency for image   3
+     tcpu =  46041.9    self-consistency for image   4
+
+     activation energy (->) =   1.180046 eV
+     activation energy (<-) =   4.451537 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.2728677            3.628261            F
+         3     -20570.5181881            2.110872            F
+         4     -20572.0388026            1.313923            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.303 bohr
+     inter-image distance =  1.826 bohr
+
+     ------------------------------ iteration  10 ------------------------------
+
+     tcpu =  47639.2    self-consistency for image   2
+     tcpu =  49578.1    self-consistency for image   3
+     tcpu =  52429.6    self-consistency for image   4
+
+     activation energy (->) =   0.739088 eV
+     activation energy (<-) =   4.010579 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20570.9591463            4.829827            F
+         3     -20570.9918974            2.314326            F
+         4     -20572.2805480            1.674215            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.955 bohr
+     inter-image distance =  1.989 bohr
+
+     ------------------------------ iteration  11 ------------------------------
+
+     tcpu =  54185.7    self-consistency for image   2
+     tcpu =  60226.9    self-consistency for image   3
+     tcpu =  62041.5    self-consistency for image   4
+
+     activation energy (->) =   0.920209 eV
+     activation energy (<-) =   4.191700 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.3161822            3.725199            F
+         3     -20570.7780252            2.285628            F
+         4     -20572.1792602            1.419736            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.552 bohr
+     inter-image distance =  1.888 bohr
+
+     ------------------------------ iteration  12 ------------------------------
+
+     tcpu =  63641.6    self-consistency for image   2
+     tcpu =  65191.4    self-consistency for image   3
+     tcpu =  66483.8    self-consistency for image   4
+
+     activation energy (->) =   0.838408 eV
+     activation energy (<-) =   4.109899 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.5073098            2.821083            F
+         3     -20570.8598265            2.026478            F
+         4     -20572.2291266            1.388836            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.572 bohr
+     inter-image distance =  1.893 bohr
+
+     ------------------------------ iteration  13 ------------------------------
+
+     tcpu =  67604.3    self-consistency for image   2
+     tcpu =  71827.9    self-consistency for image   3
+     tcpu =  73482.2    self-consistency for image   4
+
+     activation energy (->) =   0.555716 eV
+     activation energy (<-) =   3.827207 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.3342409            5.740037            F
+         3     -20571.1425177            0.893923            F
+         4     -20572.4515878            1.286299            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.755 bohr
+     inter-image distance =  1.939 bohr
+
+     ------------------------------ iteration  14 ------------------------------
+
+     tcpu =  75143.8    self-consistency for image   2
+     tcpu =  76986.6    self-consistency for image   3
+     tcpu =  78479.5    self-consistency for image   4
+
+     activation energy (->) =   0.652628 eV
+     activation energy (<-) =   3.924119 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6675795            0.656618            F
+         3     -20571.0456064            1.440295            F
+         4     -20572.3525828            1.311741            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.644 bohr
+     inter-image distance =  1.911 bohr
+
+     ------------------------------ iteration  15 ------------------------------
+
+     tcpu =  79853.0    self-consistency for image   2
+     tcpu =  81018.2    self-consistency for image   3
+     tcpu =  82437.1    self-consistency for image   4
+
+     activation energy (->) =   0.600748 eV
+     activation energy (<-) =   3.872239 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6730510            0.533122            F
+         3     -20571.0974860            1.226305            F
+         4     -20572.3917145            1.294591            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.679 bohr
+     inter-image distance =  1.920 bohr
+
+     ------------------------------ iteration  16 ------------------------------
+
+     tcpu =  83563.3    self-consistency for image   2
+     tcpu =  85998.4    self-consistency for image   3
+     tcpu =  87863.3    self-consistency for image   4
+
+     activation energy (->) =   0.628994 eV
+     activation energy (<-) =   3.900485 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.5098109            3.585915            F
+         3     -20571.0692399            4.535078            F
+         4     -20572.7029487            1.170163            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  8.014 bohr
+     inter-image distance =  2.003 bohr
+
+     ------------------------------ iteration  17 ------------------------------
+
+     tcpu =  89260.2    self-consistency for image   2
+     tcpu =  90498.9    self-consistency for image   3
+     tcpu =  92191.9    self-consistency for image   4
+
+     activation energy (->) =   0.455335 eV
+     activation energy (<-) =   3.726826 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.5890022            2.496221            F
+         3     -20571.2428987            2.606944            F
+         4     -20572.7318996            1.108744            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.984 bohr
+     inter-image distance =  1.996 bohr
+
+     ------------------------------ iteration  18 ------------------------------
+
+     tcpu =  93306.5    self-consistency for image   2
+     tcpu =  95322.1    self-consistency for image   3
+     tcpu =  97165.7    self-consistency for image   4
+
+     activation energy (->) =   0.370422 eV
+     activation energy (<-) =   3.641913 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6349882            1.373004            F
+         3     -20571.3278121            1.175314            F
+         4     -20572.7400813            1.056327            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  7.917 bohr
+     inter-image distance =  1.979 bohr
+
+     ------------------------------ iteration  19 ------------------------------
+
+     tcpu =  98492.5    self-consistency for image   2
+     tcpu = 100191.0    self-consistency for image   3
+     tcpu = 102077.8    self-consistency for image   4
+
+     activation energy (->) =   0.233550 eV
+     activation energy (<-) =   3.505041 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.5141449            2.395960            F
+         3     -20571.4646840            1.600065            F
+         4     -20573.0435386            1.067903            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  8.276 bohr
+     inter-image distance =  2.069 bohr
+
+     ------------------------------ iteration  20 ------------------------------
+
+     tcpu = 103482.6    self-consistency for image   2
+     tcpu = 105057.1    self-consistency for image   3
+     tcpu = 106647.0    self-consistency for image   4
+
+     activation energy (->) =   0.239277 eV
+     activation energy (<-) =   3.510768 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6348028            1.471974            F
+         3     -20571.4589574            1.050346            F
+         4     -20573.0053048            0.979531            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  8.190 bohr
+     inter-image distance =  2.048 bohr
+
+     ------------------------------ iteration  21 ------------------------------
+
+     tcpu = 108025.8    self-consistency for image   2
+     tcpu = 109347.3    self-consistency for image   3
+     tcpu = 110698.8    self-consistency for image   4
+
+     activation energy (->) =   0.242432 eV
+     activation energy (<-) =   3.513923 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6727840            0.543051            F
+         3     -20571.4558023            0.673713            F
+         4     -20573.0122858            0.977737            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  8.175 bohr
+     inter-image distance =  2.044 bohr
+
+     ------------------------------ iteration  22 ------------------------------
+
+     tcpu = 112086.4    self-consistency for image   2
+     tcpu = 113039.3    self-consistency for image   3
+     tcpu = 114210.5    self-consistency for image   4
+
+     activation energy (->) =   0.231437 eV
+     activation energy (<-) =   3.502928 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6750370            0.479684            F
+         3     -20571.4667972            0.656157            F
+         4     -20573.0429418            0.973957            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  8.201 bohr
+     inter-image distance =  2.050 bohr
+
+     ------------------------------ iteration  23 ------------------------------
+
+     tcpu = 115155.5    self-consistency for image   2
+     tcpu = 116152.5    self-consistency for image   3
+     tcpu = 117895.4    self-consistency for image   4
+
+     activation energy (->) =   0.192159 eV
+     activation energy (<-) =   3.463650 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6826896            0.471808            F
+         3     -20571.5060754            0.596440            F
+         4     -20573.1702135            0.954982            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  8.297 bohr
+     inter-image distance =  2.074 bohr
+
+     ------------------------------ iteration  24 ------------------------------
+
+     tcpu = 119210.8    self-consistency for image   2
+     tcpu = 120934.7    self-consistency for image   3
+     tcpu = 122993.8    self-consistency for image   4
+
+     activation energy (->) =   0.038526 eV
+     activation energy (<-) =   3.310017 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7034067            0.351040            F
+         3     -20571.6597084            0.464602            F
+         4     -20573.7318770            0.902725            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  8.802 bohr
+     inter-image distance =  2.201 bohr
+
+     ------------------------------ iteration  25 ------------------------------
+
+     tcpu = 124589.0    self-consistency for image   2
+     tcpu = 126490.5    self-consistency for image   3
+     tcpu = 128738.6    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7004109            0.549780            F
+         3     -20571.7485217            0.243617            F
+         4     -20574.2571376            0.884538            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.406 bohr
+     inter-image distance =  2.351 bohr
+
+     ------------------------------ iteration  26 ------------------------------
+
+     tcpu = 130222.9    self-consistency for image   2
+     tcpu = 131844.7    self-consistency for image   3
+     tcpu = 134264.1    self-consistency for image   4
+
+     activation energy (->) =   0.021141 eV
+     activation energy (<-) =   3.292632 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6770931            0.826771            F
+         3     -20571.7639700            0.419309            F
+         4     -20574.6660827            0.870162            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.086 bohr
+     inter-image distance =  2.522 bohr
+
+     ------------------------------ iteration  27 ------------------------------
+
+     tcpu = 135812.5    self-consistency for image   2
+     tcpu = 137247.8    self-consistency for image   3
+     tcpu = 138699.2    self-consistency for image   4
+
+     activation energy (->) =   0.010963 eV
+     activation energy (<-) =   3.282454 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6872713            0.719339            F
+         3     -20571.7735108            0.340088            F
+         4     -20574.6958208            0.806958            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.058 bohr
+     inter-image distance =  2.515 bohr
+
+     ------------------------------ iteration  28 ------------------------------
+
+     tcpu = 139809.3    self-consistency for image   2
+     tcpu = 141119.7    self-consistency for image   3
+     tcpu = 142483.3    self-consistency for image   4
+
+     activation energy (->) =   0.002094 eV
+     activation energy (<-) =   3.273585 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6961397            0.599454            F
+         3     -20571.7834312            0.304505            F
+         4     -20574.7707459            0.705672            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.101 bohr
+     inter-image distance =  2.525 bohr
+
+     ------------------------------ iteration  29 ------------------------------
+
+     tcpu = 143680.7    self-consistency for image   2
+     tcpu = 145429.4    self-consistency for image   3
+     tcpu = 147314.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7059442            0.243630            F
+         3     -20571.8034860            0.910217            F
+         4     -20574.7781953            0.700008            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.367 bohr
+     inter-image distance =  2.592 bohr
+
+     ------------------------------ iteration  30 ------------------------------
+
+     tcpu = 148928.9    self-consistency for image   2
+     tcpu = 150141.9    self-consistency for image   3
+     tcpu = 151298.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7090985            0.195199            F
+         3     -20571.8068260            0.878928            F
+         4     -20574.7425223            0.742232            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.381 bohr
+     inter-image distance =  2.595 bohr
+
+     ------------------------------ iteration  31 ------------------------------
+
+     tcpu = 152671.9    self-consistency for image   2
+     tcpu = 153827.5    self-consistency for image   3
+     tcpu = 154881.5    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7105017            0.190686            F
+         3     -20571.8093761            0.879166            F
+         4     -20574.6642085            0.802413            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.409 bohr
+     inter-image distance =  2.602 bohr
+
+     ------------------------------ iteration  32 ------------------------------
+
+     tcpu = 156211.5    self-consistency for image   2
+     tcpu = 157490.5    self-consistency for image   3
+     tcpu = 158645.5    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7133220            0.166225            F
+         3     -20571.8146312            0.847345            F
+         4     -20574.5250783            0.928268            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.444 bohr
+     inter-image distance =  2.611 bohr
+
+     ------------------------------ iteration  33 ------------------------------
+
+     tcpu = 160080.5    self-consistency for image   2
+     tcpu = 161533.1    self-consistency for image   3
+     tcpu = 162928.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7169982            0.145206            F
+         3     -20571.8274383            0.776871            F
+         4     -20574.0079990            2.582812            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.536 bohr
+     inter-image distance =  2.634 bohr
+
+     ------------------------------ iteration  34 ------------------------------
+
+     tcpu = 164665.1    self-consistency for image   2
+     tcpu = 166544.2    self-consistency for image   3
+     tcpu = 168196.7    self-consistency for image   4
+
+     activation energy (->) =   1.261707 eV
+     activation energy (<-) =   4.533198 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7050184            0.472616            F
+         3     -20571.8622147            0.668545            F
+         4     -20570.4365275           29.682197            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.905 bohr
+     inter-image distance =  2.726 bohr
+
+     ------------------------------ iteration  35 ------------------------------
+
+     tcpu = 170420.2    self-consistency for image   2
+     tcpu = 172209.3    self-consistency for image   3
+     tcpu = 173768.4    self-consistency for image   4
+
+     activation energy (->) =   4.610994 eV
+     activation energy (<-) =   7.882485 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.6707943            0.750443            F
+         3     -20571.8989084            0.665046            F
+         4     -20567.0872404           64.028972            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 11.275 bohr
+     inter-image distance =  2.819 bohr
+
+     ------------------------------ iteration  36 ------------------------------
+
+     tcpu = 176241.2    self-consistency for image   2
+     tcpu = 178062.4    self-consistency for image   3
+     tcpu = 179593.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7057731            0.350328            F
+         3     -20571.8729974            0.311580            F
+         4     -20574.3274290            2.433280            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.451 bohr
+     inter-image distance =  2.613 bohr
+
+     ------------------------------ iteration  37 ------------------------------
+
+     tcpu = 181589.0    self-consistency for image   2
+     tcpu = 182801.6    self-consistency for image   3
+     tcpu = 184129.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7106824            0.238125            F
+         3     -20571.8733594            0.398053            F
+         4     -20574.2410461            3.968475            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.551 bohr
+     inter-image distance =  2.638 bohr
+
+     ------------------------------ iteration  38 ------------------------------
+
+     tcpu = 185802.4    self-consistency for image   2
+     tcpu = 187220.0    self-consistency for image   3
+     tcpu = 188408.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7148887            0.210794            F
+         3     -20571.8751135            0.352453            F
+         4     -20574.4965237            2.578776            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.487 bohr
+     inter-image distance =  2.622 bohr
+
+     ------------------------------ iteration  39 ------------------------------
+
+     tcpu = 189906.0    self-consistency for image   2
+     tcpu = 191323.2    self-consistency for image   3
+     tcpu = 192714.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7206770            0.171247            F
+         3     -20571.8809119            0.231793            F
+         4     -20574.8242791            0.805281            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.366 bohr
+     inter-image distance =  2.591 bohr
+
+     ------------------------------ iteration  40 ------------------------------
+
+     tcpu = 194658.2    self-consistency for image   2
+     tcpu = 196114.6    self-consistency for image   3
+     tcpu = 197488.4    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7217455            0.138220            F
+         3     -20571.8845356            0.135809            F
+         4     -20574.8709764            0.767098            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.293 bohr
+     inter-image distance =  2.573 bohr
+
+     ------------------------------ iteration  41 ------------------------------
+
+     tcpu = 199341.5    self-consistency for image   2
+     tcpu = 200400.3    self-consistency for image   3
+     tcpu = 201420.0    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7221613            0.126512            F
+         3     -20571.8853058            0.106302            F
+         4     -20574.8814808            0.717683            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.279 bohr
+     inter-image distance =  2.570 bohr
+
+     ------------------------------ iteration  42 ------------------------------
+
+     tcpu = 202847.4    self-consistency for image   2
+     tcpu = 204325.2    self-consistency for image   3
+     tcpu = 205542.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7212955            0.124928            F
+         3     -20571.8836316            0.110033            F
+         4     -20574.8833508            0.612250            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.315 bohr
+     inter-image distance =  2.579 bohr
+
+     broyden uphill step : history is reset
+
+
+     ------------------------------ iteration  43 ------------------------------
+
+     tcpu = 207251.5    self-consistency for image   2
+     tcpu = 208351.3    self-consistency for image   3
+     tcpu = 209394.0    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7217703            0.113718            F
+         3     -20571.8842700            0.121681            F
+         4     -20574.8984422            0.554151            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.298 bohr
+     inter-image distance =  2.574 bohr
+
+     ------------------------------ iteration  44 ------------------------------
+
+     tcpu = 211033.5    self-consistency for image   2
+     tcpu = 212505.5    self-consistency for image   3
+     tcpu = 213864.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7229026            0.122280            F
+         3     -20571.8872586            0.218325            F
+         4     -20574.8950698            0.969633            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.171 bohr
+     inter-image distance =  2.543 bohr
+
+     ------------------------------ iteration  45 ------------------------------
+
+     tcpu = 215960.8    self-consistency for image   2
+     tcpu = 217028.3    self-consistency for image   3
+     tcpu = 218026.5    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7232569            0.051963            F
+         3     -20571.8868582            0.212558            F
+         4     -20574.9158902            0.742935            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.182 bohr
+     inter-image distance =  2.545 bohr
+
+     ------------------------------ iteration  46 ------------------------------
+
+     tcpu = 219429.2    self-consistency for image   2
+     tcpu = 220574.5    self-consistency for image   3
+     tcpu = 221580.3    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7234194            0.030690            F
+         3     -20571.8863583            0.218875            F
+         4     -20574.9242457            0.644296            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.176 bohr
+     inter-image distance =  2.544 bohr
+
+     ------------------------------ iteration  47 ------------------------------
+
+     tcpu = 222788.3    self-consistency for image   2
+     tcpu = 224333.9    self-consistency for image   3
+     tcpu = 225731.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7230328            0.151504            F
+         3     -20571.8797314            0.214355            F
+         4     -20574.9432982            0.284479            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.174 bohr
+     inter-image distance =  2.543 bohr
+
+     ------------------------------ iteration  48 ------------------------------
+
+     tcpu = 227244.1    self-consistency for image   2
+     tcpu = 228530.7    self-consistency for image   3
+     tcpu = 229553.3    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7234807            0.105207            F
+         3     -20571.8809308            0.207221            F
+         4     -20574.9477567            0.144474            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.168 bohr
+     inter-image distance =  2.542 bohr
+
+     ------------------------------ iteration  49 ------------------------------
+
+     tcpu = 230792.5    self-consistency for image   2
+     tcpu = 231870.7    self-consistency for image   3
+     tcpu = 232921.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7235100            0.102425            F
+         3     -20571.8805748            0.198872            F
+         4     -20574.9483914            0.117929            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.164 bohr
+     inter-image distance =  2.541 bohr
+
+     ------------------------------ iteration  50 ------------------------------
+
+     tcpu = 233947.1    self-consistency for image   2
+     tcpu = 235019.4    self-consistency for image   3
+     tcpu = 236074.7    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7234917            0.098509            F
+         3     -20571.8802110            0.191600            F
+         4     -20574.9490440            0.092563            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.160 bohr
+     inter-image distance =  2.540 bohr
+
+     ------------------------------ iteration  51 ------------------------------
+
+     tcpu = 237235.4    self-consistency for image   2
+     tcpu = 238801.6    self-consistency for image   3
+     tcpu = 240231.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7205959            0.198860            F
+         3     -20571.8648024            0.398024            F
+         4     -20574.9502035            0.297736            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.045 bohr
+     inter-image distance =  2.511 bohr
+
+     ------------------------------ iteration  52 ------------------------------
+
+     tcpu = 241793.1    self-consistency for image   2
+     tcpu = 243258.8    self-consistency for image   3
+     tcpu = 244587.4    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7229176            0.070341            F
+         3     -20571.8752642            0.130581            F
+         4     -20574.9517756            0.079349            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.107 bohr
+     inter-image distance =  2.527 bohr
+
+     ------------------------------ iteration  53 ------------------------------
+
+     tcpu = 246083.5    self-consistency for image   2
+     tcpu = 246913.1    self-consistency for image   3
+     tcpu = 247767.5    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7228841            0.066142            F
+         3     -20571.8748944            0.129769            F
+         4     -20574.9518475            0.075420            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.098 bohr
+     inter-image distance =  2.525 bohr
+
+     ------------------------------ iteration  54 ------------------------------
+
+     tcpu = 248649.1    self-consistency for image   2
+     tcpu = 249701.5    self-consistency for image   3
+     tcpu = 250609.4    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7228914            0.062692            F
+         3     -20571.8748046            0.134138            F
+         4     -20574.9516252            0.072297            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.091 bohr
+     inter-image distance =  2.523 bohr
+
+     ------------------------------ iteration  55 ------------------------------
+
+     tcpu = 251591.7    self-consistency for image   2
+     tcpu = 252754.6    self-consistency for image   3
+     tcpu = 253912.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7226080            0.050652            F
+         3     -20571.8735930            0.152276            F
+         4     -20574.9477599            0.197184            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.057 bohr
+     inter-image distance =  2.514 bohr
+
+     ------------------------------ iteration  56 ------------------------------
+
+     tcpu = 255317.6    self-consistency for image   2
+     tcpu = 256400.8    self-consistency for image   3
+     tcpu = 257393.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7224803            0.043022            F
+         3     -20571.8726955            0.152752            F
+         4     -20574.9456067            0.242730            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.043 bohr
+     inter-image distance =  2.511 bohr
+
+     ------------------------------ iteration  57 ------------------------------
+
+     tcpu = 258614.0    self-consistency for image   2
+     tcpu = 259554.8    self-consistency for image   3
+     tcpu = 260547.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7222941            0.039485            F
+         3     -20571.8708282            0.144039            F
+         4     -20574.9433828            0.248894            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.026 bohr
+     inter-image distance =  2.507 bohr
+
+     ------------------------------ iteration  58 ------------------------------
+
+     tcpu = 261727.1    self-consistency for image   2
+     tcpu = 262785.5    self-consistency for image   3
+     tcpu = 263787.6    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7222954            0.041645            F
+         3     -20571.8699749            0.133935            F
+         4     -20574.9445851            0.188346            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.025 bohr
+     inter-image distance =  2.506 bohr
+
+     ------------------------------ iteration  59 ------------------------------
+
+     tcpu = 264752.9    self-consistency for image   2
+     tcpu = 265804.2    self-consistency for image   3
+     tcpu = 266944.4    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7222073            0.046892            F
+         3     -20571.8674932            0.103691            F
+         4     -20574.9463427            0.112916            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.024 bohr
+     inter-image distance =  2.506 bohr
+
+     ------------------------------ iteration  60 ------------------------------
+
+     tcpu = 268050.4    self-consistency for image   2
+     tcpu = 268821.9    self-consistency for image   3
+     tcpu = 269727.7    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7221868            0.045554            F
+         3     -20571.8672004            0.098052            F
+         4     -20574.9467110            0.119023            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.023 bohr
+     inter-image distance =  2.506 bohr
+
+     ------------------------------ iteration  61 ------------------------------
+
+     tcpu = 270904.9    self-consistency for image   2
+     tcpu = 271985.0    self-consistency for image   3
+     tcpu = 273010.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7221340            0.042324            F
+         3     -20571.8667825            0.086692            F
+         4     -20574.9473372            0.116273            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.020 bohr
+     inter-image distance =  2.505 bohr
+
+     ------------------------------ iteration  62 ------------------------------
+
+     tcpu = 274180.8    self-consistency for image   2
+     tcpu = 274983.9    self-consistency for image   3
+     tcpu = 275882.5    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7221122            0.039230            F
+         3     -20571.8668206            0.083474            F
+         4     -20574.9478972            0.122058            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.017 bohr
+     inter-image distance =  2.504 bohr
+
+     ------------------------------ iteration  63 ------------------------------
+
+     tcpu = 277061.6    self-consistency for image   2
+     tcpu = 277772.0    self-consistency for image   3
+     tcpu = 278650.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220773            0.035292            F
+         3     -20571.8667480            0.077788            F
+         4     -20574.9483995            0.141890            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.013 bohr
+     inter-image distance =  2.503 bohr
+
+     ------------------------------ iteration  64 ------------------------------
+
+     tcpu = 279793.4    self-consistency for image   2
+     tcpu = 280674.2    self-consistency for image   3
+     tcpu = 281627.7    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220216            0.027898            F
+         3     -20571.8666650            0.068194            F
+         4     -20574.9491712            0.167504            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.005 bohr
+     inter-image distance =  2.501 bohr
+
+     ------------------------------ iteration  65 ------------------------------
+
+     tcpu = 282815.5    self-consistency for image   2
+     tcpu = 283704.1    self-consistency for image   3
+     tcpu = 284608.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219586            0.018570            F
+         3     -20571.8666637            0.068025            F
+         4     -20574.9500882            0.173483            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.995 bohr
+     inter-image distance =  2.499 bohr
+
+     ------------------------------ iteration  66 ------------------------------
+
+     tcpu = 285788.3    self-consistency for image   2
+     tcpu = 286678.4    self-consistency for image   3
+     tcpu = 287564.3    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7218941            0.018533            F
+         3     -20571.8667784            0.082703            F
+         4     -20574.9510172            0.153488            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.983 bohr
+     inter-image distance =  2.496 bohr
+
+     ------------------------------ iteration  67 ------------------------------
+
+     tcpu = 288731.7    self-consistency for image   2
+     tcpu = 289457.6    self-consistency for image   3
+     tcpu = 290103.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7218905            0.020570            F
+         3     -20571.8670427            0.074843            F
+         4     -20574.9514198            0.096304            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.978 bohr
+     inter-image distance =  2.494 bohr
+
+     ------------------------------ iteration  68 ------------------------------
+
+     tcpu = 291062.4    self-consistency for image   2
+     tcpu = 292009.7    self-consistency for image   3
+     tcpu = 292746.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219104            0.020714            F
+         3     -20571.8673065            0.062226            F
+         4     -20574.9513620            0.092476            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.975 bohr
+     inter-image distance =  2.494 bohr
+
+     ------------------------------ iteration  69 ------------------------------
+
+     tcpu = 293865.0    self-consistency for image   2
+     tcpu = 294954.7    self-consistency for image   3
+     tcpu = 296039.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219638            0.019101            F
+         3     -20571.8682199            0.077539            F
+         4     -20574.9487217            0.137345            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.966 bohr
+     inter-image distance =  2.491 bohr
+
+     ------------------------------ iteration  70 ------------------------------
+
+     tcpu = 297350.5    self-consistency for image   2
+     tcpu = 298316.7    self-consistency for image   3
+     tcpu = 299196.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219633            0.017646            F
+         3     -20571.8680868            0.075347            F
+         4     -20574.9492720            0.105743            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.968 bohr
+     inter-image distance =  2.492 bohr
+
+     ------------------------------ iteration  71 ------------------------------
+
+     tcpu = 300161.9    self-consistency for image   2
+     tcpu = 301153.0    self-consistency for image   3
+     tcpu = 302103.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219865            0.014248            F
+         3     -20571.8682464            0.078307            F
+         4     -20574.9485796            0.122998            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.969 bohr
+     inter-image distance =  2.492 bohr
+
+     ------------------------------ iteration  72 ------------------------------
+
+     tcpu = 303263.6    self-consistency for image   2
+     tcpu = 304188.5    self-consistency for image   3
+     tcpu = 305122.6    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220048            0.014991            F
+         3     -20571.8684149            0.081320            F
+         4     -20574.9478337            0.138528            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.969 bohr
+     inter-image distance =  2.492 bohr
+
+     ------------------------------ iteration  73 ------------------------------
+
+     tcpu = 306161.3    self-consistency for image   2
+     tcpu = 307235.4    self-consistency for image   3
+     tcpu = 308248.3    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220425            0.020898            F
+         3     -20571.8686414            0.085097            F
+         4     -20574.9466954            0.145737            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.971 bohr
+     inter-image distance =  2.493 bohr
+
+     ------------------------------ iteration  74 ------------------------------
+
+     tcpu = 309398.0    self-consistency for image   2
+     tcpu = 310526.4    self-consistency for image   3
+     tcpu = 311664.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220972            0.038522            F
+         3     -20571.8692289            0.094289            F
+         4     -20574.9426697            0.165950            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.980 bohr
+     inter-image distance =  2.495 bohr
+
+     ------------------------------ iteration  75 ------------------------------
+
+     tcpu = 312957.5    self-consistency for image   2
+     tcpu = 314043.7    self-consistency for image   3
+     tcpu = 315145.5    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7221040            0.037205            F
+         3     -20571.8690361            0.088208            F
+         4     -20574.9443735            0.132956            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.982 bohr
+     inter-image distance =  2.496 bohr
+
+     ------------------------------ iteration  76 ------------------------------
+
+     tcpu = 316281.3    self-consistency for image   2
+     tcpu = 317485.8    self-consistency for image   3
+     tcpu = 318741.0    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219042            0.026976            F
+         3     -20571.8674228            0.089320            F
+         4     -20574.9467619            0.327190            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.993 bohr
+     inter-image distance =  2.498 bohr
+
+     ------------------------------ iteration  77 ------------------------------
+
+     tcpu = 320195.3    self-consistency for image   2
+     tcpu = 321745.5    self-consistency for image   3
+     tcpu = 323527.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7159009            0.155090            F
+         3     -20571.8538521            0.705608            F
+         4     -20574.6614257            3.348124            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.048 bohr
+     inter-image distance =  2.512 bohr
+
+     broyden uphill step : history is reset
+
+
+     ------------------------------ iteration  78 ------------------------------
+
+     tcpu = 325600.9    self-consistency for image   2
+     tcpu = 326800.3    self-consistency for image   3
+     tcpu = 328254.4    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7176929            0.165615            F
+         3     -20571.8583278            0.608609            F
+         4     -20574.8138287            1.948916            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.997 bohr
+     inter-image distance =  2.499 bohr
+
+     ------------------------------ iteration  79 ------------------------------
+
+     tcpu = 329483.5    self-consistency for image   2
+     tcpu = 330914.7    self-consistency for image   3
+     tcpu = 332419.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7204598            0.185239            F
+         3     -20571.8673925            0.345994            F
+         4     -20574.9184703            1.113318            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.900 bohr
+     inter-image distance =  2.475 bohr
+
+     ------------------------------ iteration  80 ------------------------------
+
+     tcpu = 334073.5    self-consistency for image   2
+     tcpu = 335277.2    self-consistency for image   3
+     tcpu = 336423.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7208703            0.180290            F
+         3     -20571.8692590            0.259644            F
+         4     -20574.9187043            1.073879            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.889 bohr
+     inter-image distance =  2.472 bohr
+
+     ------------------------------ iteration  81 ------------------------------
+
+     tcpu = 337973.8    self-consistency for image   2
+     tcpu = 339602.9    self-consistency for image   3
+     tcpu = 340673.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7212114            0.157083            F
+         3     -20571.8705642            0.161035            F
+         4     -20574.9304616            0.910316            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.898 bohr
+     inter-image distance =  2.474 bohr
+
+     ------------------------------ iteration  82 ------------------------------
+
+     tcpu = 342144.3    self-consistency for image   2
+     tcpu = 343266.8    self-consistency for image   3
+     tcpu = 344327.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7216067            0.104640            F
+         3     -20571.8715064            0.077819            F
+         4     -20574.9466270            0.548970            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.933 bohr
+     inter-image distance =  2.483 bohr
+
+     ------------------------------ iteration  83 ------------------------------
+
+     tcpu = 345852.9    self-consistency for image   2
+     tcpu = 347252.3    self-consistency for image   3
+     tcpu = 348461.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7224204            0.029556            F
+         3     -20571.8739610            0.194506            F
+         4     -20574.9236215            0.302758            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.017 bohr
+     inter-image distance =  2.504 bohr
+
+     ------------------------------ iteration  84 ------------------------------
+
+     tcpu = 350212.1    self-consistency for image   2
+     tcpu = 351405.9    self-consistency for image   3
+     tcpu = 352513.7    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7221558            0.033695            F
+         3     -20571.8725643            0.135067            F
+         4     -20574.9420728            0.250969            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.977 bohr
+     inter-image distance =  2.494 bohr
+
+     ------------------------------ iteration  85 ------------------------------
+
+     tcpu = 354064.0    self-consistency for image   2
+     tcpu = 355014.8    self-consistency for image   3
+     tcpu = 356016.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7221963            0.023239            F
+         3     -20571.8722906            0.132898            F
+         4     -20574.9428475            0.219735            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.982 bohr
+     inter-image distance =  2.495 bohr
+
+     ------------------------------ iteration  86 ------------------------------
+
+     tcpu = 357065.9    self-consistency for image   2
+     tcpu = 358158.3    self-consistency for image   3
+     tcpu = 359249.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7222335            0.016350            F
+         3     -20571.8716382            0.123209            F
+         4     -20574.9450720            0.162484            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.985 bohr
+     inter-image distance =  2.496 bohr
+
+     ------------------------------ iteration  87 ------------------------------
+
+     tcpu = 360411.5    self-consistency for image   2
+     tcpu = 361490.5    self-consistency for image   3
+     tcpu = 362580.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7222540            0.031943            F
+         3     -20571.8705635            0.105953            F
+         4     -20574.9476235            0.069367            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.990 bohr
+     inter-image distance =  2.498 bohr
+
+     ------------------------------ iteration  88 ------------------------------
+
+     tcpu = 363861.8    self-consistency for image   2
+     tcpu = 364940.3    self-consistency for image   3
+     tcpu = 365954.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7222588            0.044571            F
+         3     -20571.8695219            0.088284            F
+         4     -20574.9485343            0.065872            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.994 bohr
+     inter-image distance =  2.499 bohr
+
+     ------------------------------ iteration  89 ------------------------------
+
+     tcpu = 367239.0    self-consistency for image   2
+     tcpu = 368003.5    self-consistency for image   3
+     tcpu = 368767.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7222353            0.040642            F
+         3     -20571.8696408            0.089126            F
+         4     -20574.9486632            0.054293            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.993 bohr
+     inter-image distance =  2.498 bohr
+
+     ------------------------------ iteration  90 ------------------------------
+
+     tcpu = 369780.1    self-consistency for image   2
+     tcpu = 370533.8    self-consistency for image   3
+     tcpu = 371280.3    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7222288            0.039911            F
+         3     -20571.8695055            0.085951            F
+         4     -20574.9488265            0.050664            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.992 bohr
+     inter-image distance =  2.498 bohr
+
+     ------------------------------ iteration  91 ------------------------------
+
+     tcpu = 372252.4    self-consistency for image   2
+     tcpu = 373924.1    self-consistency for image   3
+     tcpu = 375601.5    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7133865            0.216162            F
+         3     -20571.8416931            0.830063            F
+         4     -20574.8052582            1.899108            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.907 bohr
+     inter-image distance =  2.477 bohr
+
+     ------------------------------ iteration  92 ------------------------------
+
+     tcpu = 377603.9    self-consistency for image   2
+     tcpu = 378947.5    self-consistency for image   3
+     tcpu = 380309.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7169790            0.184128            F
+         3     -20571.8514085            0.641694            F
+         4     -20574.8812285            1.112778            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.882 bohr
+     inter-image distance =  2.471 bohr
+
+     ------------------------------ iteration  93 ------------------------------
+
+     tcpu = 381791.5    self-consistency for image   2
+     tcpu = 383218.4    self-consistency for image   3
+     tcpu = 384788.3    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7201143            0.120591            F
+         3     -20571.8613790            0.353634            F
+         4     -20574.9367882            0.395801            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.885 bohr
+     inter-image distance =  2.471 bohr
+
+     ------------------------------ iteration  94 ------------------------------
+
+     tcpu = 386686.3    self-consistency for image   2
+     tcpu = 388391.7    self-consistency for image   3
+     tcpu = 390142.0    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7199417            0.115479            F
+         3     -20571.8737012            0.405125            F
+         4     -20574.8486011            1.100155            F
+         5     -20574.9697251            0.020276            T
+
+     path length          = 10.022 bohr
+     inter-image distance =  2.506 bohr
+
+     ------------------------------ iteration  95 ------------------------------
+
+     tcpu = 392202.9    self-consistency for image   2
+     tcpu = 393629.2    self-consistency for image   3
+     tcpu = 395167.5    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219740            0.056130            F
+         3     -20571.8734233            0.193922            F
+         4     -20574.9202202            0.601823            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.982 bohr
+     inter-image distance =  2.496 bohr
+
+     ------------------------------ iteration  96 ------------------------------
+
+     tcpu = 396916.0    self-consistency for image   2
+     tcpu = 398354.4    self-consistency for image   3
+     tcpu = 399944.7    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219595            0.015993            F
+         3     -20571.8687976            0.053872            F
+         4     -20574.9501302            0.046522            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.955 bohr
+     inter-image distance =  2.489 bohr
+
+     ------------------------------ iteration  97 ------------------------------
+
+     tcpu = 401826.2    self-consistency for image   2
+     tcpu = 402901.7    self-consistency for image   3
+     tcpu = 403995.7    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219950            0.015510            F
+         3     -20571.8690398            0.056127            F
+         4     -20574.9499505            0.042100            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.954 bohr
+     inter-image distance =  2.488 bohr
+
+     ------------------------------ iteration  98 ------------------------------
+
+     tcpu = 405083.8    self-consistency for image   2
+     tcpu = 406150.2    self-consistency for image   3
+     tcpu = 407237.7    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220105            0.014512            F
+         3     -20571.8692785            0.059785            F
+         4     -20574.9497151            0.038202            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.952 bohr
+     inter-image distance =  2.488 bohr
+
+     ------------------------------ iteration  99 ------------------------------
+
+     tcpu = 408334.2    self-consistency for image   2
+     tcpu = 409429.6    self-consistency for image   3
+     tcpu = 410540.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220209            0.012866            F
+         3     -20571.8698946            0.068884            F
+         4     -20574.9486689            0.076072            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.949 bohr
+     inter-image distance =  2.487 bohr
+
+     ------------------------------ iteration 100 ------------------------------
+
+     tcpu = 411854.2    self-consistency for image   2
+     tcpu = 412548.1    self-consistency for image   3
+     tcpu = 413425.6    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220267            0.012796            F
+         3     -20571.8699126            0.067590            F
+         4     -20574.9487252            0.067729            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.950 bohr
+     inter-image distance =  2.488 bohr
+
+     ------------------------------ iteration 101 ------------------------------
+
+     tcpu = 414229.4    self-consistency for image   2
+     tcpu = 415561.1    self-consistency for image   3
+     tcpu = 416759.8    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220017            0.047665            F
+         3     -20571.8697572            0.115494            F
+         4     -20574.9479097            0.093712            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.968 bohr
+     inter-image distance =  2.492 bohr
+
+     ------------------------------ iteration 102 ------------------------------
+
+     tcpu = 417962.4    self-consistency for image   2
+     tcpu = 419046.3    self-consistency for image   3
+     tcpu = 420170.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220619            0.023178            F
+         3     -20571.8701137            0.055864            F
+         4     -20574.9484509            0.067991            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.962 bohr
+     inter-image distance =  2.490 bohr
+
+     ------------------------------ iteration 103 ------------------------------
+
+     tcpu = 421200.1    self-consistency for image   2
+     tcpu = 422557.6    self-consistency for image   3
+     tcpu = 423789.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219481            0.048283            F
+         3     -20571.8698262            0.119580            F
+         4     -20574.9493326            0.061212            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.943 bohr
+     inter-image distance =  2.486 bohr
+
+     ------------------------------ iteration 104 ------------------------------
+
+     tcpu = 425087.2    self-consistency for image   2
+     tcpu = 426237.0    self-consistency for image   3
+     tcpu = 427436.0    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220693            0.020331            F
+         3     -20571.8702175            0.057655            F
+         4     -20574.9488547            0.047209            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.958 bohr
+     inter-image distance =  2.489 bohr
+
+     ------------------------------ iteration 105 ------------------------------
+
+     tcpu = 428629.3    self-consistency for image   2
+     tcpu = 429460.6    self-consistency for image   3
+     tcpu = 430220.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220671            0.019953            F
+         3     -20571.8702637            0.057333            F
+         4     -20574.9489537            0.043095            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.957 bohr
+     inter-image distance =  2.489 bohr
+
+     ------------------------------ iteration 106 ------------------------------
+
+     tcpu = 431086.0    self-consistency for image   2
+     tcpu = 431942.0    self-consistency for image   3
+     tcpu = 432863.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220698            0.019380            F
+         3     -20571.8703126            0.056834            F
+         4     -20574.9490406            0.042459            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.956 bohr
+     inter-image distance =  2.489 bohr
+
+     ------------------------------ iteration 107 ------------------------------
+
+     tcpu = 433788.7    self-consistency for image   2
+     tcpu = 434853.1    self-consistency for image   3
+     tcpu = 435937.7    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220809            0.018051            F
+         3     -20571.8704204            0.055699            F
+         4     -20574.9491966            0.043405            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.955 bohr
+     inter-image distance =  2.489 bohr
+
+     ------------------------------ iteration 108 ------------------------------
+
+     tcpu = 436932.2    self-consistency for image   2
+     tcpu = 438019.4    self-consistency for image   3
+     tcpu = 439121.1    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7220662            0.015453            F
+         3     -20571.8706568            0.053517            F
+         4     -20574.9495555            0.045071            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.951 bohr
+     inter-image distance =  2.488 bohr
+
+     ------------------------------ iteration 109 ------------------------------
+
+     tcpu = 440103.9    self-consistency for image   2
+     tcpu = 441273.4    self-consistency for image   3
+     tcpu = 442436.2    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.017320            T
+         2     -20571.7219667            0.023589            F
+         3     -20571.8712646            0.047454            F
+         4     -20574.9504080            0.043032            F
+         5     -20574.9697251            0.020276            T
+
+     path length          =  9.942 bohr
+     inter-image distance =  2.486 bohr
+
+     ---------------------------------------------------------------------------
+
+
+     neb: convergence achieved in 109 iterations
+ 
+     NEB          :   4d 6h42m CPU   5d 3h12m WALL
+
+ 
+   This run was terminated on:  13: 7:30   4May2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

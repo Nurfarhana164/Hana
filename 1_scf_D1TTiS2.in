@@ -1,0 +1,76 @@
+&CONTROL
+    calculation='scf'
+    prefix='TiS2_3x3_trigonal_defect'
+    restart_mode='from_scratch'
+    outdir='./outdir'
+    pseudo_dir='.'
+    !tprnfor = .true.
+    !tstress = .true.
+    !verbosity = 'high'
+    !etot_conv_thr =   1.2000000000d-04
+    !forc_conv_thr =   1.0000000000d-04
+    disk_io = 'medium' !This don't save in storage - can go faster.
+/
+&SYSTEM
+   ibrav = 4 
+   a = 10.1654723115
+   c = 15
+   nat = 26
+   ntyp = 2
+   !nosym = .false. !default using symmetry
+   ecutwfc = 80
+   !ecutrho = 400  
+   occupations = 'smearing' !'smearing'
+   degauss = 0.02 
+   smearing = 'gaussian'!0.02 faster
+   vdw_corr = 'grimme-d2'
+   nspin = 2
+   starting_magnetization(1) =   1.0000000000d-01
+   starting_magnetization(2) =   4.1666666667d-01
+
+/
+&ELECTRONS
+    conv_thr = 1.0d-8, 
+    mixing_beta = 0.4,
+    electron_maxstep = 100 
+    mixing_mode      = 'plain' 
+	mixing_ndim      = 8 !default
+	diagonalization  = 'david' 
+	diago_david_ndim = 4 !default 2 -faster if 4
+	startingpot      = 'atomic' !default
+	startingwfc      = 'atomic+random'!default
+/
+ATOMIC_SPECIES
+S      32.065 s_pbe_v1.4.uspp.F.UPF
+Ti     47.867 ti_pbe_v1.4.uspp.F.UPF
+
+ATOMIC_POSITIONS {angstrom}
+Ti           -0.0126422540       -0.0054349705        2.0141001232
+Ti           -1.6926638396        2.9169058126        2.1235481144
+Ti           -3.4043262805        5.8818499971        2.1236065158
+Ti            3.3900248359       -0.2422801764        1.8193925256
+Ti            1.4836054457        3.0596970974        1.8194041686
+Ti            0.0191740936        5.8819173437        2.1235780751
+Ti            6.7925801091       -0.0053300994        2.0140002110
+Ti            5.2964510364        3.0597676092        1.8193113980
+Ti            3.3900792217        5.8882318654        2.0141047767
+S             0.0769604363        1.9882243121        3.4395644643
+S            -1.6926984856        4.8935375303        3.5157543645
+S            -3.3239232072        7.8788262173        3.4396249333
+S             1.7082800538        4.8136648693        3.4396247508
+S            -0.0614056390        7.8788571098        3.4396430025
+S             6.7030429957        1.9882331623        3.4395917420
+S             5.0718463307        4.8136559305        3.4396415986
+S             3.3900397239        7.8281380180        3.4665035031
+S             1.7375856354        1.0050003908        0.6334963851
+S            -0.0979642994        3.9728982688        0.5217340358
+S            -1.6927038526        6.7350015099        0.5216934324
+S             5.0424861329        1.0050569709        0.6334188161
+S             3.3900563046        3.8671538396        0.6334853552
+S             1.6895975903        6.8463677439        0.6057982676
+S             8.4727746200        0.9880912469        0.6058346336
+S             6.8780509251        3.9729236300        0.5216841290
+S             5.0905093623        6.8463718334        0.6057929273
+
+K_POINTS automatic
+6 6 1 0 0 0 

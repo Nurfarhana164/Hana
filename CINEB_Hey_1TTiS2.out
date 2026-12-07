@@ -1,0 +1,102 @@
+
+     Program NEB v.7.0 starts on  4May2026 at 20:42:29 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on    48 processors
+
+     MPI processes distributed on     1 nodes
+     R & G space division:  proc/nbgrp/npool/nimage =      48
+     11060 MiB available memory on the printing compute node when the environment starts
+ 
+
+     Parsing file: NEB_Climbing.in
+     Reading input from pw_1.in
+Warning: card &CELL ignored
+Warning: card     CELL_DYNAMICS  = "BFGS" ignored
+Warning: card     PRESS_CONV_THR =  0.5 !DEFAULT ignored
+Warning: card / ignored
+
+     -------------------------------------------------
+     Parameters for Dispersion (Grimme-D2) Correction:
+     -------------------------------------------------
+       atom      VdW radius       C_6     
+
+        S          3.180        193.230
+        Ti         2.952        374.666
+        H          1.892          4.857
+     Reading input from pw_2.in
+Warning: card &CELL ignored
+Warning: card     CELL_DYNAMICS  = "BFGS" ignored
+Warning: card     PRESS_CONV_THR =  0.5 !DEFAULT ignored
+Warning: card / ignored
+
+     -------------------------------------------------
+     Parameters for Dispersion (Grimme-D2) Correction:
+     -------------------------------------------------
+       atom      VdW radius       C_6     
+
+        S          3.180        193.230
+        Ti         2.952        374.666
+        H          1.892          4.857
+
+     reading file 'TopS_1T.path'
+
+ 
+     string_method                 =    neb
+     restart_mode                  =    restart
+     opt_scheme                    =    broyden
+     num_of_images                 =    5
+     nstep_path                    =    150
+     CI_scheme                     =    auto
+     first_last_opt                =    F
+     use_freezing                  =    F
+     ds                            =    1.0000 a.u.
+     k_max                         =    0.1000 a.u.
+     k_min                         =    0.1000 a.u.
+     suggested k_max               =    0.6169 a.u.
+     suggested k_min               =    0.6169 a.u.
+     path_thr                      =    0.0500 eV / A
+
+     ------------------------------ iteration 110 ------------------------------
+
+     tcpu =      1.3    self-consistency for image   2
+     tcpu =   1191.7    self-consistency for image   3
+     tcpu =   2400.9    self-consistency for image   4
+
+     activation energy (->) =   0.000000 eV
+     activation energy (<-) =   3.271491 eV
+
+     image        energy (eV)        error (eV/A)        frozen
+
+         1     -20571.6982341            0.068526            T
+         2     -20571.7219730            0.022283            F
+         3     -20571.8712651            0.047422            F
+         4     -20574.9504103            0.042698            F
+         5     -20574.9697251            0.020276            T
+
+     climbing image =  1
+
+     path length          =  9.942 bohr
+     inter-image distance =  2.486 bohr
+
+     ---------------------------------------------------------------------------
+
+
+     neb: convergence achieved in 110 iterations
+ 
+     NEB          :  51m30.54s CPU  58m58.38s WALL
+
+ 
+   This run was terminated on:  21:41:27   4May2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

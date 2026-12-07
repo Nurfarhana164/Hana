@@ -1,0 +1,77 @@
+&CONTROL
+    calculation='scf'
+    prefix='TiS2_3x3_hexagonal'
+    restart_mode='from_scratch'
+    outdir='./outdir'
+    pseudo_dir='.'
+    !tprnfor = .true.
+    !tstress = .true.
+    !verbosity = 'high'
+    !etot_conv_thr =   1.2000000000d-04
+    !forc_conv_thr =   1.0000000000d-04
+    disk_io = 'medium' !This don't save in storage - can go faster.
+/
+&SYSTEM
+   ibrav = 4 
+   celldm(1) = 18.8843470
+   celldm(3) = 1.50109772
+   nat = 27
+   ntyp = 2
+   !nosym = .false. !default using symmetry
+   ecutwfc = 80
+   !ecutrho = 400  
+   occupations = 'smearing' !'smearing'
+   degauss = 0.02 
+   smearing = 'gaussian'!0.02 faster
+   vdw_corr = 'grimme-d2'
+   nspin = 2
+   starting_magnetization(1) =   1.0000000000d-01
+   starting_magnetization(2) =   4.1666666667d-01
+
+/
+&ELECTRONS
+    conv_thr = 1.0d-8, 
+    mixing_beta = 0.4,
+    electron_maxstep = 100 
+    mixing_mode      = 'plain' 
+	mixing_ndim      = 8 !default
+	diagonalization  = 'david' 
+	diago_david_ndim = 4 !default 2 -faster if 4
+	startingpot      = 'atomic' !default
+	startingwfc      = 'atomic+random'!default
+/
+ATOMIC_SPECIES
+S      32.065 s_pbe_v1.4.uspp.F.UPF
+Ti     47.867 ti_pbe_v1.4.uspp.F.UPF
+
+ATOMIC_POSITIONS {angstrom}
+Ti            0.0015575430        1.9249571459        3.2430304795
+Ti           -1.6642881718        4.8094481374        3.2430433125
+Ti           -3.3299481424        7.6937457958        3.2430332882
+Ti            3.3319871324        1.9244491919        3.2430340538
+Ti            1.6659045713        4.8090683075        3.2430357690
+Ti            0.0004856779        7.6932707612        3.2430343980
+Ti            6.6633422921        1.9240358026        3.2430314445
+Ti            4.9972828476        4.8086098551        3.2430323200
+Ti            3.3316063983        7.6929192056        3.2430387891
+S             1.6665394651        0.9639441665        4.7519177058
+S             0.0005503495        3.8484501068        4.7513847716
+S            -1.6655936016        6.7326715864        4.7518599163
+S             4.9975521318        0.9632422477        4.7514422697
+S             3.3316237931        3.8476245645        4.7509286325
+S             1.6654010610        6.7318971634        4.7513330309
+S             8.3283447448        0.9626216866        4.7518540281
+S             6.6624749710        3.8470538255        4.7514382715
+S             4.9962734820        6.7312787600        4.7518337024
+S             1.6665474861        0.9639471075        1.7341291663
+S             0.0005516021        3.8484560746        1.7346779800
+S            -1.6655890694        6.7326699499        1.7342080343
+S             4.9975521395        0.9632429902        1.7346185467
+S             3.3316232781        3.8476282446        1.7351340309
+S             1.6653971149        6.7318959352        1.7347316624
+S             8.3283360928        0.9626259408        1.7341969647
+S             6.6624755298        3.8470567751        1.7346245152
+S             4.9962713515        6.7312733395        1.7342190996
+
+K_POINTS automatic
+6 6 1 0 0 0 
